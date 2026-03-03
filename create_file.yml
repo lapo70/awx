@@ -1,0 +1,9 @@
+---
+- name: Create a file on all hosts
+  hosts: all
+  become: yes
+  tasks:
+    - name: Create /home/ppc/testfile.txt
+      file:
+        path: /home/ppc/testfile.txt
+        state: touch
